@@ -12,5 +12,5 @@ def driver():
     driver.maximize_window()
     yield driver
     # Đóng trình duyệt sau khi test xong
-    time.sleep(5);
+    time.sleep(1);
     driver.quit()
